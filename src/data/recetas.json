@@ -38,5 +38,18 @@
       "Salsa picante"
     ],
     "preparacion": "Cocina la carne con cebolla y tomate hasta que esté bien sazonada. Calienta las tortillas en un sartén. Rellena con la carne y decora con cilantro fresco. Acompaña con salsa picante."
+  },
+  {
+    "id": 4,
+    "nombre": "Pizza Margarita",
+    "imagen": "/images/pizza.jpg",
+    "ingredientes": [
+      "1 base de pizza",
+      "150g de salsa de tomate",
+      "200g de mozzarella",
+      "Hojas de albahaca fresca",
+      "Aceite de oliva"
+    ],
+    "preparacion": "Extiende la salsa de tomate sobre la base. Coloca la mozzarella en trozos y hornea a 220°C por 10-12 minutos. Añade hojas de albahaca fresca y un chorrito de aceite de oliva antes de servir."
   }
 ]
