@@ -24,5 +24,19 @@
       "Salsa César"
     ],
     "preparacion": "Lava y corta la lechuga. Agrega el pollo en tiras y los crutones. Vierte la salsa César y mezcla bien. Espolvorea con queso parmesano rallado antes de servir."
+  },
+  {
+    "id": 3,
+    "nombre": "Tacos de Carne",
+    "imagen": "/images/tacos.jpg",
+    "ingredientes": [
+      "8 tortillas de maíz",
+      "300g de carne de res",
+      "1 cebolla picada",
+      "1 tomate picado",
+      "Cilantro fresco",
+      "Salsa picante"
+    ],
+    "preparacion": "Cocina la carne con cebolla y tomate hasta que esté bien sazonada. Calienta las tortillas en un sartén. Rellena con la carne y decora con cilantro fresco. Acompaña con salsa picante."
   }
 ]
