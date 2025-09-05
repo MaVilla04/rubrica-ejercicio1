@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from "astro:content";
+interface Props {
+  receta: CollectionEntry<"recetas">;
+}
+
+const { receta } = Astro.props;
+const { nombre, imagen, ingredientes, preparacion } = receta.data;
+---
+
+<article
+  class="flex flex-col p-4 m-2.5 border border-blue-400 rounded-lg hover:shadow-lg"
+>
+  <h4 class="text-xl font-semibold">{nombre}</h4>
+  <img
+    src={imagen}
+    alt={"imagen: " + nombre}
+    class="mx-auto my-4 mb-2 w-180 h-112 rounded-md"
+  />
+  <div>
+    <p class="font-semibold">Ingredientes</p>
+    <ul class="mr-4">
+      {ingredientes.map((i) => <li>{i}</li>)}
+    </ul>
+    <p class="font-semibold">Preparacion</p>
+    <p class="text-wrap">{preparacion}</p>
+  </div>
+</article>
