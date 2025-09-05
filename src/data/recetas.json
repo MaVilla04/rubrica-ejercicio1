@@ -15,7 +15,7 @@
   {
     "id": 2,
     "nombre": "Ensalada César",
-    "imagen": "/images/cesar.jpg",
+    "imagen": "https://www.fifteenspatulas.com/wp-content/uploads/2011/10/Caesar-Salad-Fifteen-Spatulas-3.jpg",
     "ingredientes": [
       "1 lechuga romana",
       "200g de pechuga de pollo a la plancha",
