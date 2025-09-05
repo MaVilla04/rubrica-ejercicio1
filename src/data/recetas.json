@@ -11,5 +11,18 @@
       "Sal y pimienta al gusto"
     ],
     "preparacion": "Cocina la pasta al dente. Sofríe la tocineta hasta que esté dorada. Bate los huevos con el queso parmesano. Mezcla la pasta caliente con la tocineta y luego incorpora la mezcla de huevo y queso, removiendo rápidamente. Ajusta sal y pimienta."
+  },
+  {
+    "id": 2,
+    "nombre": "Ensalada César",
+    "imagen": "/images/cesar.jpg",
+    "ingredientes": [
+      "1 lechuga romana",
+      "200g de pechuga de pollo a la plancha",
+      "Crutones",
+      "50g de queso parmesano rallado",
+      "Salsa César"
+    ],
+    "preparacion": "Lava y corta la lechuga. Agrega el pollo en tiras y los crutones. Vierte la salsa César y mezcla bien. Espolvorea con queso parmesano rallado antes de servir."
   }
 ]
