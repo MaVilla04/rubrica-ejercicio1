@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pasta Carbonara",
+    "imagen": "/images/carbonara.jpg",
+    "ingredientes": [
+      "200g de spaghetti",
+      "2 huevos",
+      "50g de queso parmesano rallado",
+      "100g de tocineta",
+      "Sal y pimienta al gusto"
+    ],
+    "preparacion": "Cocina la pasta al dente. Sofríe la tocineta hasta que esté dorada. Bate los huevos con el queso parmesano. Mezcla la pasta caliente con la tocineta y luego incorpora la mezcla de huevo y queso, removiendo rápidamente. Ajusta sal y pimienta."
+  }
+]
