@@ -51,5 +51,18 @@
       "Aceite de oliva"
     ],
     "preparacion": "Extiende la salsa de tomate sobre la base. Coloca la mozzarella en trozos y hornea a 220°C por 10-12 minutos. Añade hojas de albahaca fresca y un chorrito de aceite de oliva antes de servir."
+  },
+  {
+    "id": 5,
+    "nombre": "Sopa de Tomate",
+    "imagen": "/images/sopa.jpg",
+    "ingredientes": [
+      "5 tomates maduros",
+      "1 cebolla",
+      "2 dientes de ajo",
+      "500ml de caldo de verduras",
+      "Sal, pimienta y albahaca al gusto"
+    ],
+    "preparacion": "Sofríe la cebolla y el ajo. Agrega los tomates troceados y cocina por 10 minutos. Añade el caldo y deja hervir 15 minutos. Tritura con batidora hasta obtener una crema suave. Sirve caliente con albahaca fresca."
   }
 ]
