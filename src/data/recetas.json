@@ -2,7 +2,7 @@
   {
     "id": 1,
     "nombre": "Pasta Carbonara",
-    "imagen": "/images/carbonara.jpg",
+    "imagen": "https://www.vincenzosplate.com/wp-content/uploads/2021/01/spaghetti-carbonara.png",
     "ingredientes": [
       "200g de spaghetti",
       "2 huevos",
