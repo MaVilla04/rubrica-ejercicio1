@@ -42,7 +42,7 @@
   {
     "id": 4,
     "nombre": "Pizza Margarita",
-    "imagen": "/images/pizza.jpg",
+    "imagen": "https://pizzeriaciao.es/wp-content/uploads/2020/03/BLOG-RECETA-PIZZA-MARGARITA-MAR17-800x600-1.jpg",
     "ingredientes": [
       "1 base de pizza",
       "150g de salsa de tomate",
