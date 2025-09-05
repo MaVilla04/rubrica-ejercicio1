@@ -28,7 +28,7 @@
   {
     "id": 3,
     "nombre": "Tacos de Carne",
-    "imagen": "/images/tacos.jpg",
+    "imagen": "https://cdn.colombia.com/gastronomia/2011/08/26/tacos-de-bistec-de-carne-de-res-3177.jpg",
     "ingredientes": [
       "8 tortillas de maíz",
       "300g de carne de res",
